@@ -5,8 +5,6 @@ permalink: /projects/ai-evaluation/
 description: Bringing technical methodology, data analysis, and program delivery together to inform service improvements.
 kind: Experience overview
 period: 2022–2025
-role: Senior Technical Program Manager, Amazon
-focus: AI/ML evaluation and cross-team delivery
 visual: evaluation
 ---
 

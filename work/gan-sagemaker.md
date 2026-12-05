@@ -5,8 +5,6 @@ permalink: /projects/gan-sagemaker/
 description: A published engineering walkthrough connecting a custom generative model to managed cloud training.
 kind: Published engineering example
 period: 2021
-role: Author, AWS Machine Learning Blog
-focus: PyTorch, managed training, and model artifacts
 visual: gan
 ---
 

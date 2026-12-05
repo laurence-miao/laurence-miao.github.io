@@ -27,7 +27,6 @@ The public abstract reports a **32% reduction in the average gap between narrati
 
 **Authors:** Feng Miao and Noorhan Abbas.  
 **Published:** November 21, 2026, on Zenodo.  
-**Status:** Working paper, version 0.1.  
 **DOI:** [10.5281/zenodo.24417789](https://doi.org/10.5281/zenodo.24417789).
 
 This overview summarizes the public abstract. The paper's full-text files are restricted on Zenodo.

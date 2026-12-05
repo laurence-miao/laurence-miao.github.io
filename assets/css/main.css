@@ -210,9 +210,6 @@ html[data-theme-setting="light"] #light-toggle-light { display: inline-block; }
 .work-page > .paper-visual { max-width: 37.5rem; margin-inline: auto; }
 .work-page .visual-core { max-width: 540px; width: 100%; margin-inline: auto; }
 .work-page .visual-topics { max-width: 540px; width: 100%; margin-inline: auto; }
-.work-facts { display: flex; gap: 3rem; flex-wrap: wrap; margin: 1.5rem 0 0; }
-.work-facts dt { color: var(--global-text-color-light); font-size: .875rem; }
-.work-facts dd { margin: .2rem 0 0; font-weight: 500; }
 .prose { max-width: 72ch; margin-inline: auto; }
 .post-content h2, .post-content h3 { margin-top: 2.5rem; }
 .post-content h2 { font-size: 1.6rem; }
@@ -276,7 +273,6 @@ pre code { padding: 0; font-size: inherit; color: inherit; background: transpare
   .toc-layout { display: block; }
   .toc-sidebar { display: none; }
   .section-heading { gap: 1rem; align-items: flex-start; flex-direction: column; margin-bottom: 1.5rem; }
-  .work-facts { gap: 1rem; flex-direction: column; }
 }
 @media (max-width: 479.98px) {
   .container { padding-inline: 18px; }

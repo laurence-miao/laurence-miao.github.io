@@ -5,8 +5,6 @@ permalink: /projects/generator-jury-financial-narratives/
 description: A working paper on evaluating whether generated financial narratives preserve assessments implied by structured household records.
 kind: Working paper
 period: November 2026 · Version 0.1
-role: Co-author
-focus: Assessment consistency in synthetic data
 visual: generator-jury
 paper_url: https://doi.org/10.5281/zenodo.24417789
 ---

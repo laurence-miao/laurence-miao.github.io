@@ -5,8 +5,6 @@ permalink: /projects/brilliedu-google-cloud/
 description: A Google Cloud solution I designed for a Customer Engineer interview, using AI and human review to turn partner materials into approved learning plans.
 kind: Interview solution design
 period: Google Cloud Customer Engineer
-role: Solution designer and interview candidate
-focus: Google Cloud architecture and generative AI
 visual: brilliedu
 presentation_url: https://docs.google.com/presentation/d/1SI7tqlC9ozOQBpEd4n2xd3TPftN-wGWsco5wZLYWkBE/edit?usp=sharing
 slide_count: 22

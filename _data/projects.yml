@@ -1,5 +1,5 @@
 # Curated work, displayed in this order on the homepage and /projects/.
-- title: "Synthetic Household Financial Narratives: A Dataset and Evaluation Study"
+- title: "From Structured Data to Synthetic Narratives: Evaluating the Consistency of LLM-Based Household Financial Assessments"
   type: Working paper
   context: Zenodo · November 2026 · Version 0.1
   description: A framework for evaluating whether synthetic household financial narratives preserve assessments derived from their source records, using a two-tier LLM jury.

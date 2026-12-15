@@ -1,6 +1,6 @@
 ---
 layout: work
-title: "Synthetic Household Financial Narratives: A Dataset and Evaluation Study"
+title: "From Structured Data to Synthetic Narratives: Evaluating the Consistency of LLM-Based Household Financial Assessments"
 permalink: /projects/generator-jury-financial-narratives/
 description: A working paper on evaluating whether generated financial narratives preserve assessments implied by structured household records.
 kind: Working paper

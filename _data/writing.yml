@@ -10,7 +10,7 @@
     - name: Read article
       url: /writing/favorite-skills/
 
-- title: "Synthetic Household Financial Narratives: A Dataset and Evaluation Study"
+- title: "From Structured Data to Synthetic Narratives: Evaluating the Consistency of LLM-Based Household Financial Assessments"
   abbr: Working paper
   venue: Zenodo · Version 0.1
   date: 2026-11-21

@@ -26,7 +26,7 @@ Laurence Miao's background spans evaluating AI/ML services, designing cloud solu
 
 - [My favorite AI agent skills](https://laurence-miao.github.io/writing/favorite-skills/): A list of favorite AI agent skill collections for software engineering, research-paper writing, and academic research. (Personal collection, November 2026)
 - [From Structured Data to Synthetic Narratives: Evaluating the Consistency of LLM-Based Household Financial Assessments](https://doi.org/10.5281/zenodo.24417789): By Feng Miao and Noorhan Abbas. A framework for assessing consistency between synthetic financial narratives and their source records. Public abstract; full text restricted on Zenodo. (Zenodo · Version 0.1, November 2026)
-- [Doc2vec evaluation: practical lessons for document embeddings](https://laurence-miao.github.io/a%20summary%20on%20paper%201607.05368%20v2.pdf): Notes on the empirical evaluation of doc2vec by Jey Han Lau and Timothy Baldwin. (Paper reading notes, February 2023)
+- [Doc2vec evaluation: practical lessons for document embeddings](https://laurence-miao.github.io/assets/pdf/doc2vec-evaluation-summary.pdf): Notes on the empirical evaluation of doc2vec by Jey Han Lau and Timothy Baldwin. (Paper reading notes, February 2023)
 - [Build GAN with PyTorch and Amazon SageMaker](https://aws.amazon.com/blogs/machine-learning/build-gan-with-pytorch-and-amazon-sagemaker/): A hands-on introduction to generative models and managed training. (AWS Machine Learning Blog, December 2021)
 - [Building generative adversarial networks with PyTorch](https://aws.amazon.com/cn/blogs/china/easily-build-pytorch-generative-adversarial-networks-gan/): A practical introduction to building a GAN with PyTorch. (AWS China Blog, April 2020, in Chinese)
 - [Aurora encryption at rest with AWS KMS](https://aws.amazon.com/cn/blogs/china/defense-depth-aws-data-how-to-configure-aurora-integrate-kms-static-encryptio/): A walkthrough of configuring Aurora database encryption with AWS Key Management Service. (AWS China Blog, October 2019, in Chinese)
@@ -35,7 +35,7 @@ Laurence Miao's background spans evaluating AI/ML services, designing cloud solu
 
 - [Upload ZIP contents to S3 without extracting to disk](https://laurence-miao.github.io/notes/2021/upload-zip-contents-to-s3/): A short boto3 script that uploads every file inside a zip archive to an S3 prefix, without extracting the archive to disk first. (October 2021; historical reference, not revalidated)
 - [Install WSL on Windows Server 2019](https://laurence-miao.github.io/notes/2021/wsl-on-windows-server-2019/): Reference links for setting up WSL on Windows Server 2019. (October 2021; historical reference, not revalidated)
-- [Install TensorFlow 2.4 in Conda env](https://laurence-miao.github.io/conda_tf24.html): Conda environment setup for TensorFlow 2.4, including Apple-silicon (M1) Macs, plus registering the Jupyter kernel. (March 2021; historical reference, not revalidated)
+- [Install TensorFlow 2.4 in Conda env](https://laurence-miao.github.io/notes/2021/tensorflow-2-4-conda-env/): Conda environment setup for TensorFlow 2.4, including Apple-silicon (M1) Macs, plus registering the Jupyter kernel. (March 2021; historical reference, not revalidated)
 
 ## Profiles
 

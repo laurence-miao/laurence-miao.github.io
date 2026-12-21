@@ -32,3 +32,5 @@ python3 -m venv .venv
 The generated preview PNG is checked in; GitHub Pages does not run the Python script. Fonts for the social image use Arial on macOS or DejaVu Sans on Linux, with Pillow's default as a fallback.
 
 Canonical URLs, social metadata, the sitemap, and robots.txt all derive from `url` in `_config.yml`. Existing note URLs are preserved.
+
+`llms.txt` is a guide to the site for AI agents ([llmstxt.org](https://llmstxt.org)). It lists work, writing, and notes from the same data files and `_posts/`, so it updates itself. Its background and experience lines repeat `index.md` and `_layouts/about.html`: change them together.

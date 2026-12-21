@@ -1,0 +1,49 @@
+---
+layout: null
+permalink: /llms.txt
+---
+{%- comment -%}
+  A guide to this site for AI agents and LLM tools, following https://llmstxt.org.
+  Work, writing and notes are built from _data/projects.yml, _data/writing.yml and
+  _posts/. The background and experience lines repeat index.md and
+  _layouts/about.html: change them together.
+{%- endcomment -%}
+# {{ site.title }}
+
+> {{ site.description | strip_newlines | strip }}
+
+Laurence Miao's background spans evaluating AI/ML services, designing cloud solutions, and leading technical programs.
+
+- 2022–2025, Amazon: Senior Technical Program Manager. AI/ML service evaluation, technical methodology, and cross-team program delivery.
+- 2018–2021, AWS: Solutions Architect. Cloud architecture, enterprise prototyping, and practical AI/ML guidance.
+- From 2004: earlier roles in software development and engineering management.
+
+## Pages
+
+{% assign index_urls = "/,/projects/,/writing/,/notes/" | split: "," -%}
+{% for url in index_urls -%}
+{% assign index_page = site.pages | where: "url", url | first -%}
+- [{{ index_page.title }}]({{ url | absolute_url }}): {{ index_page.description }}
+{% endfor %}
+## Work
+
+{% for item in site.data.projects -%}
+- [{{ item.title }}]({{ item.url | absolute_url }}): {{ item.description }} ({{ item.type }}; {{ item.context }})
+{% endfor %}
+## Writing
+
+{% assign writing = site.data.writing | sort: "date" | reverse -%}
+{% for item in writing -%}
+- [{{ item.title }}]({{ item.links.first.url | absolute_url }}): {{ item.description }} ({{ item.venue }}, {{ item.date | date: "%B %Y" }}{% if item.language != "English" %}, in {{ item.language }}{% endif %})
+{% endfor %}
+## Notes
+
+{% for post in site.posts -%}
+- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description }} ({{ post.date | date: "%B %Y" }}{% if post.archived %}; historical reference, not revalidated{% endif %})
+{% endfor %}
+## Profiles
+
+{% for item in site.social -%}
+- [{{ item.title }}]({{ item.url }})
+{% endfor -%}
+- [ORCID](https://orcid.org/0009-0003-6692-8602)

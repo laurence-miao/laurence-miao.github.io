@@ -1,6 +1,0 @@
-{%- assign p = include.post -%}
-{%- if p.tags.size > 0 %}
-  {%- for tag in p.tags %}
-<i class="fa-solid fa-hashtag fa-sm" aria-hidden="true"></i> {{ tag }}{% unless forloop.last %} &nbsp; {% endunless %}
-  {%- endfor -%}
-{%- endif -%}

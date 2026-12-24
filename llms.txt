@@ -24,6 +24,7 @@ Laurence Miao's background spans evaluating AI/ML services, designing cloud solu
 
 ## Writing
 
+- [Education in the age of AI: from execution to judgment](https://laurence-miao.github.io/writing/education-must-build-judgment/): Building software with AI agents changed how I see education. Its focus needs to shift from completing tasks to developing understanding, judgment, and responsibility. (Personal essay, December 2026)
 - [My favorite AI agent skills](https://laurence-miao.github.io/writing/favorite-skills/): A list of favorite AI agent skill collections for software engineering, research-paper writing, and academic research. (Personal collection, November 2026)
 - [From Structured Data to Synthetic Narratives: Evaluating the Consistency of LLM-Based Household Financial Assessments](https://doi.org/10.5281/zenodo.24417789): By Feng Miao and Noorhan Abbas. A framework for assessing consistency between synthetic financial narratives and their source records. Public abstract; full text restricted on Zenodo. (Zenodo · Version 0.1, November 2026)
 - [Doc2vec evaluation: practical lessons for document embeddings](https://laurence-miao.github.io/assets/pdf/doc2vec-evaluation-summary.pdf): Notes on the empirical evaluation of doc2vec by Jey Han Lau and Timothy Baldwin. (Paper reading notes, February 2023)

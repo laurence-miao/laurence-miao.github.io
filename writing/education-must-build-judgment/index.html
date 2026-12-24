@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Education in the age of AI: from execution to judgment | Laurence Miao</title>
+    <meta name="description" content="Building software with AI agents changed how I see education. Its focus needs to shift from completing tasks to developing understanding, judgment, and responsibility.">
+    <meta name="author" content="Laurence Miao">
+    <link rel="canonical" href="https://laurence-miao.github.io/writing/education-must-build-judgment/">
+
+    <meta property="og:site_name" content="Laurence Miao">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Education in the age of AI: from execution to judgment | Laurence Miao">
+    <meta property="og:description" content="Building software with AI agents changed how I see education. Its focus needs to shift from completing tasks to developing understanding, judgment, and responsibility.">
+    <meta property="og:url" content="https://laurence-miao.github.io/writing/education-must-build-judgment/">
+    <meta property="og:image" content="https://laurence-miao.github.io/assets/img/social-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Laurence Miao — AI/ML evaluation, cloud architecture, and technical leadership">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%A7%AA%3C/text%3E%3C/svg%3E">
+
+    <!-- Loaded without defer on purpose: it sets the color theme before first paint. -->
+    <script src="/assets/js/site.js?v=1798150803"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&amp;display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous">
+    <link rel="stylesheet" href="/assets/css/main.css?v=1798150803">
+
+  </head>
+  <body class="fixed-top-nav layout-post">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header>
+      <nav id="navbar" class="navbar fixed-top" aria-label="Main">
+        <div class="container">
+          <a class="navbar-brand" href="/"><span class="font-weight-bold">Laurence</span> Miao</a>
+          <button class="navbar-toggler collapsed" type="button" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="icon-bar top-bar"></span>
+            <span class="icon-bar middle-bar"></span>
+            <span class="icon-bar bottom-bar"></span>
+          </button>
+          <div class="navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="/">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/projects/">Work</a>
+              </li>
+              <li class="nav-item active">
+                <a class="nav-link" href="/writing/" aria-current="page">Writing</a>
+              </li>
+              <li class="toggle-container">
+                <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme">
+                  <i class="fa-solid fa-circle-half-stroke" id="light-toggle-system" aria-hidden="true"></i>
+                  <i class="fa-solid fa-moon" id="light-toggle-dark" aria-hidden="true"></i>
+                  <i class="fa-solid fa-sun" id="light-toggle-light" aria-hidden="true"></i>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+
+    <main class="container mt-5" id="main-content" tabindex="-1">
+      <div class="post">
+  <header class="post-header">
+    <h1 class="post-title">Education in the age of AI: from execution to judgment</h1>
+    <p class="post-meta">Published <time datetime="2026-12-24">December 24, 2026</time></p>
+    <p class="post-tags">
+<i class="fa-solid fa-hashtag fa-sm" aria-hidden="true"></i> Education &nbsp; 
+<i class="fa-solid fa-hashtag fa-sm" aria-hidden="true"></i> Human judgment &nbsp; 
+<i class="fa-solid fa-hashtag fa-sm" aria-hidden="true"></i> AI agents &nbsp; 
+<i class="fa-solid fa-hashtag fa-sm" aria-hidden="true"></i> Software engineering</p>
+  </header>
+
+  <article class="post-content">
+    
+    <p>Building software with AI agents led me to think more deeply about how education needs to change. As AI takes on more of the work students are learning to do, I believe education needs to rethink what it teaches, what it rewards, and what counts as evidence of learning. The focus needs to shift from completing tasks to developing the understanding and judgment needed to make decisions and take responsibility for them.</p>
+
+<p>That perspective grew out of my work on an LLM thesis and the final project for the AI-Assisted Software Programming course in my MBA at Santa Clara University’s Leavey School of Business. For that project, I built an early-stage prototype called ClaimAtlas, an experimental application that uses LLMs to analyze academic papers and surface evidence supporting my research.</p>
+
+<h2 id="what-building-with-agents-showed-me">What building with agents showed me</h2>
+
+<p>What made this project especially eye-opening was how it was built. Rather than treating AI as a single coding assistant, I structured a multi-agent engineering team that combined frontier models from Anthropic and OpenAI with open-weight models. Each agent had a distinct organizational role: product manager (PM), technical program manager (TPM), software development manager (SDM), or software development engineer (SDE). Research systems such as <a href="https://arxiv.org/abs/2308.00352">MetaGPT</a> and <a href="https://arxiv.org/abs/2307.07924">ChatDev</a> explore the same pattern of role-based agents building software together.</p>
+
+<p>My workflow evolved across two modes of human oversight:</p>
+
+<ol>
+  <li><strong>Human-led, multi-session prompting (AI-in-the-loop).</strong> I directed agents step by step across sessions and owned the execution loop myself.</li>
+  <li><strong>Autonomous execution with human governance (human-on/out-of-the-loop).</strong> I then moved to an autonomous multi-agent workflow orchestrated through <a href="https://github.com/paperclipai/paperclip">Paperclip</a>, an open-source project by Paperclip Labs. It followed Agile practices and spec-driven development, where written specifications serve as the executable contract between human intent and agent implementation.</li>
+</ol>
+
+<p>ClaimAtlas is still an early prototype, far from a finished product. Even so, building it showed me how much structured technical work agents can carry out. In an educational setting, that makes the finished artifact only part of the story: we also need to know what the student understands and can justify.</p>
+
+<h2 id="from-completing-work-to-demonstrating-understanding">From completing work to demonstrating understanding</h2>
+
+<p>For education, the question becomes: <strong>how should teaching and assessment change when students can delegate much of the execution to AI?</strong></p>
+
+<p>My experience points toward giving greater weight to problem framing, critical judgment, and decision-making. Students need practice deciding which problem is worth solving, questioning assumptions, weighing evidence and trade-offs, and explaining why a result deserves trust.</p>
+
+<p>Research on working with AI helps explain why these capabilities matter. <a href="https://mitsloan.mit.edu/press/new-mit-sloan-research-suggests-ai-more-likely-to-complement-not-replace-human-workers">A study from MIT Sloan</a> suggests that AI is more likely to complement human workers than replace them, with judgment, ethics, creativity, and leadership among the capabilities that complement it. In <a href="https://doi.org/10.1287/orsc.2025.21838">a field experiment with 758 consultants</a> by researchers at Harvard Business School and collaborators, those using AI worked faster and completed more on tasks within its capabilities. On a task chosen to fall outside them, they were less likely to reach the correct answer than those working without it. Knowing which kind of task you are facing is itself a judgment call, and education should give students opportunities to develop it.</p>
+
+<h2 id="what-this-means-for-teaching-and-assessment">What this means for teaching and assessment</h2>
+
+<p>This changes how I would evaluate a project like ClaimAtlas. Alongside the application itself, I would want students to explain the problem they chose, defend their design decisions, show how they checked the agents’ work, and discuss what would make them revise their approach. Assignments and assessment should make that reasoning visible and give students feedback on it.</p>
+
+<p>Foundational skills remain essential to that shift. It is hard to judge work you do not understand, and understanding comes from doing some of the thinking yourself. Students still need practice reasoning through problems, both independently and with AI. Two studies illustrate why the design of that practice matters:</p>
+
+<ul>
+  <li>In <a href="https://doi.org/10.1073/pnas.2422633122">a randomized controlled trial published in PNAS</a> (Bastani et al., 2025), high school math students who practiced with an unguarded AI chat tool scored 17% lower on a later unassisted exam than students who never had access. The tool had become a crutch. A version with learning safeguards largely avoided that harm.</li>
+  <li>An MIT Media Lab preprint on <a href="https://arxiv.org/abs/2506.08872">“cognitive debt”</a> (Kosmyna et al., 2025) found that people who wrote essays with an LLM showed weaker brain connectivity and a lower sense of ownership of their work than those who wrote unaided. The study was small, with 54 participants, but the direction is worth taking seriously.</li>
+</ul>
+
+<p><strong>The educational shift is from treating a completed task as the main evidence of learning to asking what the learner can understand, evaluate, and decide.</strong> AI belongs in that process when it helps students question ideas, test their reasoning, and deepen understanding. The aim is to develop people who can make informed decisions and take responsibility for the work they direct.</p>
+
+  </article>
+  <p class="back-link"><a class="text-link" href="/writing/">All writing</a></p>
+</div>
+
+    </main>    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; 2026 Laurence Miao</p>
+        <nav aria-label="Social links"><a href="https://github.com/laurence-miao">GitHub</a><a href="https://www.linkedin.com/in/laurence-miao/">LinkedIn</a></nav>
+        <p class="footer-credit">Built with <a href="https://jekyllrb.com/">Jekyll</a>. Design inspired by <a href="https://github.com/alshedivat/al-folio">al-folio</a>.</p>
+      </div>
+    </footer>
+
+  </body>
+</html>
